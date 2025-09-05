@@ -1,3 +1,16 @@
+# metR 0.18.2
+
+## New features
+
+-   `ReadNetCDF()` now supports cdo operations via the rcdo package. You can pass an rcdo operation and it will be executed.
+
+-   `ReadNetCDF()` gains support for reading data from multiple files potentially in parallel. 
+
+## Bug fixes
+
+-   `ResidLm()` now returns a vector with NAs.
+-   `ReadNetCDF()` with subset used to return the data based on the coordinate closest to the subset dimensions. This mean that `subset = list(lat = c(-90, -20))` could return data north of 20°S if the gridpoint north of 20°S was closer to 20°S than the gridpoint South of it. While not a problem in general, this could fail catastrophically if the file didn't have data inside the requested range. This now is fixed to that it returns only data inside the desired range.
+
 # metR 0.18.1
 
 ## New features
@@ -7,7 +20,16 @@
 
 ## Potentially breaking changes
 
--   `ReadNetCDF()`\` now uses the CFtime package to parse times. This shouldn't lead to any braking changes, but times are weird and anything can happen. Please report anything amiss.
+-   `ReadNetCDF()` now uses the CFtime package to parse times.
+    This shouldn't lead to any braking changes, but times are weird and anything can happen.
+    Please report anything amiss.
+
+-   Contour breaks are now computed after scale transformation.
+    Previously they were computed using the whole dataset, which could lead to nonsensical contour breaks if scale limits removed extreme values.
+
+## Other stuff
+
+-   Reworked ordering algorithm for tanaka contours.
 
 # metR 0.18.0
 
