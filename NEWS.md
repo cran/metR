@@ -1,3 +1,9 @@
+# metR 0.18.3
+
+## Bug fixes
+
+-   Fixed `I()` notation in `ReadNetCDF()` subset.
+
 # metR 0.18.2
 
 ## New features

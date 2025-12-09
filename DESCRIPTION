@@ -1,6 +1,6 @@
 Package: metR
 Title: Tools for Easier Analysis of Meteorological Fields
-Version: 0.18.2
+Version: 0.18.3
 Authors@R: 
     person("Elio", "Campitelli", , "eliocampitelli@gmail.com", role = c("cre", "aut"),
            comment = c(ORCID = "0000-0002-7742-9230"))
@@ -23,11 +23,11 @@ ByteCompile: yes
 Encoding: UTF-8
 Language: en-GB
 LazyData: true
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-09-05 00:42:38 UTC; elio
+Packaged: 2025-12-09 00:33:13 UTC; user1
 Author: Elio Campitelli [cre, aut] (ORCID:
     <https://orcid.org/0000-0002-7742-9230>)
 Maintainer: Elio Campitelli <eliocampitelli@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-09-05 16:50:08 UTC
+Date/Publication: 2025-12-09 06:10:24 UTC
