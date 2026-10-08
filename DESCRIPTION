@@ -1,6 +1,6 @@
 Package: metR
 Title: Tools for Easier Analysis of Meteorological Fields
-Version: 0.18.3
+Version: 0.19.0
 Authors@R: 
     person("Elio", "Campitelli", , "eliocampitelli@gmail.com", role = c("cre", "aut"),
            comment = c(ORCID = "0000-0002-7742-9230"))
@@ -11,7 +11,7 @@ Description: Many useful functions and extensions for dealing with
 License: GPL-3
 URL: https://eliocamp.github.io/metR/, https://github.com/eliocamp/metR
 BugReports: https://github.com/eliocamp/metR/issues
-Depends: R (>= 2.10)
+Depends: R (>= 4.1.0)
 Imports: checkmate, data.table, digest, Formula, formula.tools, ggplot2
         (>= 3.5.0), grid, gtable, isoband, lubridate, memoise, plyr,
         purrr, rlang, scales, sf, stringr
@@ -23,11 +23,11 @@ ByteCompile: yes
 Encoding: UTF-8
 Language: en-GB
 LazyData: true
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2025-12-09 00:33:13 UTC; user1
+Packaged: 2026-10-08 03:52:07 UTC; user1
 Author: Elio Campitelli [cre, aut] (ORCID:
     <https://orcid.org/0000-0002-7742-9230>)
 Maintainer: Elio Campitelli <eliocampitelli@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-12-09 06:10:24 UTC
+Date/Publication: 2026-10-08 04:20:02 UTC
