@@ -1,6 +1,6 @@
-b192a249b2a50cfffe3eacd7c8829943 *DESCRIPTION
+af351d820afd74caf8aaf1dd17cd9aa7 *DESCRIPTION
 33474b8ec553c8fc48c3b5d14c875d6e *NAMESPACE
-eea2e5c338f8ef399fe081458537cca8 *NEWS.md
+6879a854ec16be702b73fd4479a8aa94 *NEWS.md
 d82596d74b81c7caa3c6ca13de4c7958 *R/ConvertLongitude.R
 7a10d9f747f4859b193302df0c03029c *R/Derivate.R
 a63419215c23fec3f08f23283d1f56a3 *R/EOF.R
@@ -15,8 +15,8 @@ e99989ee2a994c821175c1b550c2623c *R/GeostrophicWind.R
 0d6980cdf9a8959e992006cb540ab4cf *R/ImputeEOF.R
 8377b940f860b40329d4dfadf55b254f *R/Interpolate.R
 8bbd73b4e85e425fd9538dd50556d335 *R/MakeBreaks.R
-6bcda1b9e4d6dc2ad6cc6b37fe0eda42 *R/MaskLand.R
-a24ead28105309ba81a73c40dfbe23b5 *R/ReadNetCDF.R
+5c551f0d944f98715f683d6a36e4ee9a *R/MaskLand.R
+39a0c920d39ac1776d9d4abcbf3a202f *R/ReadNetCDF.R
 2430ed05f6580b9bed5e5e818447c097 *R/RepeatCircular.R
 f20efd9a6562ca1e36a42961d7608130 *R/Smooth2D.R
 b3e8e7f166aeb8564ea8df8cb86dd91a *R/Tajectory.R
@@ -52,8 +52,8 @@ bf69b14c97078cf3ea72e353d3e53928 *R/scale-unbinned.R
 e7a689f193dcbc901b49d9dfcedb31b1 *R/small_funs.R
 a53a7b680e24eb308692ff329d6cceaa *R/standard_atmosphere.R
 974e9400ec5b3fe6b04ca34a96660484 *R/stat_bin_circular.R
-97805769571f1097403d657ddbaee84b *R/stat_contour2.r
-1d5e0caa2327907de371009ab71fe97b *R/stat_contour_fill.R
+3ffea6fef74ca8828414c2428a1ccb5d *R/stat_contour2.r
+45aa3515f328a7f0a85451d58d5468dd *R/stat_contour_fill.R
 ac1fa11b2ee00a36299387ae95d9b971 *R/stat_na.R
 d4ef4ecabaa152a4be31c01b13395912 *R/stat_subset.R
 dd1b98d91470d1c22829a4534d42b09c *R/surface.R
@@ -61,9 +61,9 @@ a561c04cf72fd1081623efbdd1dcd4ae *R/temperature.R
 82151971fc0513d8aca74e4db1cb98cc *R/textContourGrob.R
 feb99a83d90e031ad46a3013cab0a8a4 *R/theme_fields.R
 3d458c3d4c4ed6ff47dc1e40be3a55e5 *R/zzz.R
-aa4fe156fb566515cdf97cfe15a34e78 *README.md
-533839446f70bde34a1050627ce80586 *build/partial.rdb
-128febc5300988b86f70119eb52c8d1b *build/vignette.rds
+6bae3655e15fb12c7608c2d6baec06ad *README.md
+29cf7d47d34a2b0e7ae0e2046f2d132b *build/partial.rdb
+b96b04b3320770deaf06d90c5a30e8ec *build/vignette.rds
 a24b6dfbe83df23b914ceefaa9530b70 *data/geopotential.rda
 a63c6cbf24e21120c17884e7c7fd3dc5 *data/surface.rda
 3c9d5555e9af748286d452b2aa3a03e5 *data/temperature.rda
@@ -71,10 +71,10 @@ a63c6cbf24e21120c17884e7c7fd3dc5 *data/surface.rda
 5990d3aa3873f4d194e97824827dffa4 *inst/WORDLIST
 a9021bd9eeee1c8ee9b4d70fe61e90cb *inst/doc/Visualization-tools.R
 3f121d891dad866c12102e422dbc0383 *inst/doc/Visualization-tools.Rmd
-319ce6316c15c1abd5ec582624785bb4 *inst/doc/Visualization-tools.html
+bbcbcd2097e3217fa39c21bf0629659f *inst/doc/Visualization-tools.html
 4ddc18054e36d9634e775794fd65b7cf *inst/doc/Working-with-data.R
 ea53d82a1d725ddc37f4395e9c64e184 *inst/doc/Working-with-data.Rmd
-51358e1e6ff1a216505ab72a2644b6b1 *inst/doc/Working-with-data.html
+7d8bcddecdd8b24000d1739ee1390ffa *inst/doc/Working-with-data.html
 613f49d4df1f3b3f91ebcecdc43c2b25 *inst/extdata/met.txt
 ed873b80cd8497634152de2d5dda4e3e *inst/extdata/temperature.nc
 370b41801b605fe36d5d3953ae0e524f *inst/po/en@quot/LC_MESSAGES/R-metR.mo

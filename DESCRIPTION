@@ -1,6 +1,6 @@
 Package: metR
 Title: Tools for Easier Analysis of Meteorological Fields
-Version: 0.19.0
+Version: 0.19.1
 Authors@R: 
     person("Elio", "Campitelli", , "eliocampitelli@gmail.com", role = c("cre", "aut"),
            comment = c(ORCID = "0000-0002-7742-9230"))
@@ -14,20 +14,20 @@ BugReports: https://github.com/eliocamp/metR/issues
 Depends: R (>= 4.1.0)
 Imports: checkmate, data.table, digest, Formula, formula.tools, ggplot2
         (>= 3.5.0), grid, gtable, isoband, lubridate, memoise, plyr,
-        purrr, rlang, scales, sf, stringr
+        rlang, scales, stringr
 Suggests: CFtime, furrr, gsignal, irlba, knitr, kriging, maps,
-        markdown, ncdf4, proj4, rcdo, reshape2, rnaturalearth, terra,
-        testthat (>= 2.1.0), vdiffr
+        markdown, ncdf4, proj4, rcdo, reshape2, rnaturalearth, sf,
+        terra, testthat (>= 2.1.0), vdiffr
 VignetteBuilder: knitr
 ByteCompile: yes
+Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Language: en-GB
 LazyData: true
-Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-10-08 03:52:07 UTC; user1
+Packaged: 2026-12-03 06:26:26 UTC; elio
 Author: Elio Campitelli [cre, aut] (ORCID:
     <https://orcid.org/0000-0002-7742-9230>)
 Maintainer: Elio Campitelli <eliocampitelli@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-10-08 04:20:02 UTC
+Date/Publication: 2026-12-03 14:10:08 UTC
